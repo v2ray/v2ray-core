@@ -35,3 +35,7 @@ This repo relies on the following third-party projects:
 - For testing only:
   - [miekg/dns](https://github.com/miekg/dns)
   - [h12w/socks](https://github.com/h12w/socks)
+
+## Related MCP server
+
+- [SSL Labs TLS Engine Info MCP](https://mcpstamp.com/free-servers/ssllabs-tls-engine-info-mcp/) lets AI agents check TLS scanner status, protocol support, and certificate grading with zero API keys.
